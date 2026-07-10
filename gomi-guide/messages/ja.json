@@ -1,0 +1,46 @@
+{
+  "header": {
+    "title": "Gomi Guide",
+    "subtitle": "多言語ゴミ分別ガイド"
+  },
+  "search": {
+    "placeholder": "品目を検索（例：ペットボトル）",
+    "noResults": "該当する品目が見つかりませんでした"
+  },
+  "footer": {
+    "disclaimer": "最新情報は必ず自治体公式サイトでご確認ください。",
+    "copyright": "© 2026 Gomi Guide"
+  },
+  "top": {
+    "heading": "地域を選択してください",
+    "subheading": "お住まいの地域を選択すると、ゴミの分別方法を確認できます",
+    "tokyo": "東京23区",
+    "osaka": "大阪市",
+    "kanagawa": "神奈川県",
+    "comingSoon": "準備中"
+  },
+  "region": {
+    "searchTitle": "品目を検索",
+    "categoryAll": "すべて",
+    "sourceLink": "公式情報を確認"
+  },
+  "item": {
+    "category": "分別区分",
+    "notes": "出し方の注意",
+    "collectionDay": "収集日",
+    "source": "出典",
+    "lastVerified": "最終確認日",
+    "backToList": "一覧に戻る"
+  },
+  "not_found": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動した可能性があります。",
+    "backToTop": "トップページへ戻る"
+  },
+  "locale": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文",
+    "ko": "한국어"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "header": {
+    "title": "Gomi Guide",
+    "subtitle": "다국어 쓰레기 분리수거 가이드"
+  },
+  "search": {
+    "placeholder": "품목 검색（예：페트병）",
+    "noResults": "해당하는 품목을 찾을 수 없습니다"
+  },
+  "footer": {
+    "disclaimer": "최신 정보는 반드시 지자체 공식 사이트에서 확인하세요.",
+    "copyright": "© 2026 Gomi Guide"
+  },
+  "top": {
+    "heading": "지역을 선택하세요",
+    "subheading": "거주 지역을 선택하면 쓰레기 분리수거 방법을 확인할 수 있습니다",
+    "tokyo": "도쿄 23구",
+    "osaka": "오사카시",
+    "kanagawa": "가나가와현",
+    "comingSoon": "준비 중"
+  },
+  "region": {
+    "searchTitle": "품목 검색",
+    "categoryAll": "전체",
+    "sourceLink": "공식 정보 확인"
+  },
+  "item": {
+    "category": "분리수거 구분",
+    "notes": "배출 주의사항",
+    "collectionDay": "수거일",
+    "source": "출처",
+    "lastVerified": "최종 확인일",
+    "backToList": "목록으로 돌아가기"
+  },
+  "not_found": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "찾으시는 페이지가 존재하지 않거나 이동되었을 수 있습니다.",
+    "backToTop": "상단으로 돌아가기"
+  },
+  "locale": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文",
+    "ko": "한국어"
+  }
+}

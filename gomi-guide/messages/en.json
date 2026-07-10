@@ -1,0 +1,46 @@
+{
+  "header": {
+    "title": "Gomi Guide",
+    "subtitle": "Multilingual Garbage Sorting Guide"
+  },
+  "search": {
+    "placeholder": "Search items (e.g. PET bottle)",
+    "noResults": "No items found"
+  },
+  "footer": {
+    "disclaimer": "Please always check the latest information on your municipality's official website.",
+    "copyright": "© 2026 Gomi Guide"
+  },
+  "top": {
+    "heading": "Select your area",
+    "subheading": "Choose your area to see garbage sorting rules",
+    "tokyo": "Tokyo 23 Wards",
+    "osaka": "Osaka City",
+    "kanagawa": "Kanagawa",
+    "comingSoon": "Coming Soon"
+  },
+  "region": {
+    "searchTitle": "Search items",
+    "categoryAll": "All",
+    "sourceLink": "Check official info"
+  },
+  "item": {
+    "category": "Category",
+    "notes": "Disposal notes",
+    "collectionDay": "Collection day",
+    "source": "Source",
+    "lastVerified": "Last verified",
+    "backToList": "Back to list"
+  },
+  "not_found": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backToTop": "Back to top"
+  },
+  "locale": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文",
+    "ko": "한국어"
+  }
+}

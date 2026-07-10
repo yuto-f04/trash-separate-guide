@@ -1,0 +1,371 @@
+{
+  "region_id": "shinjuku",
+  "region_name": {
+    "ja": "新宿区",
+    "en": "Shinjuku City",
+    "zh": "新宿区",
+    "ko": "신주쿠구"
+  },
+  "items": [
+    {
+      "item_id": "pet_bottle",
+      "name": {
+        "ja": "ペットボトル",
+        "en": "PET bottle",
+        "zh": "宝特瓶",
+        "ko": "페트병"
+      },
+      "category": {
+        "ja": "資源ごみ",
+        "en": "Recyclable resource",
+        "zh": "资源垃圾",
+        "ko": "자원 쓰레기"
+      },
+      "notes": {
+        "ja": "キャップとラベルを外し、軽くすすいでから出してください。",
+        "en": "Remove the cap and label, rinse lightly before disposal.",
+        "zh": "请取下瓶盖和标签，简单冲洗后再丢弃。",
+        "ko": "뚜껑과 라벨을 제거하고 가볍게 헹군 후 배출하세요."
+      },
+      "collection_day": "月2回（地域による）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "aluminum_can",
+      "name": {
+        "ja": "アルミ缶",
+        "en": "Aluminum can",
+        "zh": "铝罐",
+        "ko": "알루미늄 캔"
+      },
+      "category": {
+        "ja": "資源ごみ",
+        "en": "Recyclable resource",
+        "zh": "资源垃圾",
+        "ko": "자원 쓰레기"
+      },
+      "notes": {
+        "ja": "軽くすすいでから出してください。つぶさなくてもかまいません。",
+        "en": "Rinse lightly before disposal. Crushing is not required.",
+        "zh": "轻轻冲洗后再丢弃。无需压扁。",
+        "ko": "가볍게 헹군 후 배출하세요. 찌그러뜨릴 필요는 없습니다."
+      },
+      "collection_day": "月2回（地域による）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "steel_can",
+      "name": {
+        "ja": "スチール缶",
+        "en": "Steel can",
+        "zh": "钢罐",
+        "ko": "스틸 캔"
+      },
+      "category": {
+        "ja": "資源ごみ",
+        "en": "Recyclable resource",
+        "zh": "资源垃圾",
+        "ko": "자원 쓰레기"
+      },
+      "notes": {
+        "ja": "軽くすすいでから出してください。スプレー缶は中身を使い切り、穴を開けずに出してください。",
+        "en": "Rinse lightly. For spray cans, use up contents completely and dispose without puncturing.",
+        "zh": "轻轻冲洗后丢弃。喷雾罐请用尽内容物，不要打孔直接丢弃。",
+        "ko": "가볍게 헹군 후 배출하세요. 스프레이 캔은 내용물을 완전히 사용하고 구멍을 뚫지 말고 배출하세요."
+      },
+      "collection_day": "月2回（地域による）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "glass_bottle",
+      "name": {
+        "ja": "ガラスびん",
+        "en": "Glass bottle",
+        "zh": "玻璃瓶",
+        "ko": "유리병"
+      },
+      "category": {
+        "ja": "資源ごみ",
+        "en": "Recyclable resource",
+        "zh": "资源垃圾",
+        "ko": "자원 쓰레기"
+      },
+      "notes": {
+        "ja": "中を軽くすすいでから出してください。割れたびんは燃えないごみです。",
+        "en": "Rinse lightly before disposal. Broken bottles go in non-burnable waste.",
+        "zh": "轻轻冲洗后丢弃。破损的瓶子请作为不可燃垃圾处理。",
+        "ko": "가볍게 헹군 후 배출하세요. 깨진 병은 불연 쓰레기입니다."
+      },
+      "collection_day": "月2回（地域による）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "plastic_container",
+      "name": {
+        "ja": "プラスチック容器包装",
+        "en": "Plastic container / packaging",
+        "zh": "塑料容器包装",
+        "ko": "플라스틱 용기·포장"
+      },
+      "category": {
+        "ja": "資源ごみ",
+        "en": "Recyclable resource",
+        "zh": "资源垃圾",
+        "ko": "자원 쓰레기"
+      },
+      "notes": {
+        "ja": "「プラ」マークのついた容器・包装が対象です。中身を軽くすすいで出してください。汚れが落ちないものは燃えるごみへ。",
+        "en": "Items with the Pla mark. Rinse contents lightly. If not cleanable, place in burnable waste.",
+        "zh": "带有プラ标志的容器和包装。请简单冲洗后丢弃。无法洗净的请作为可燃垃圾处理。",
+        "ko": "플라 표시가 있는 용기·포장류입니다. 내용물을 가볍게 헹궈 배출하세요. 오염이 제거되지 않으면 가연 쓰레기로 배출하세요."
+      },
+      "collection_day": "月・木",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "cardboard",
+      "name": {
+        "ja": "段ボール",
+        "en": "Cardboard",
+        "zh": "纸箱",
+        "ko": "골판지"
+      },
+      "category": {
+        "ja": "古紙",
+        "en": "Paper waste",
+        "zh": "废纸",
+        "ko": "폐지"
+      },
+      "notes": {
+        "ja": "折り畳んでひもでしばって出してください。テープや金属は取り除いてください。",
+        "en": "Flatten and tie with string. Remove tape and metal parts.",
+        "zh": "折叠后用绳子捆绑后丢弃。请去除胶带和金属部件。",
+        "ko": "접어서 끈으로 묶어 배출하세요. 테이프와 금속 부분은 제거하세요."
+      },
+      "collection_day": "水曜日（月2回）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "newspaper",
+      "name": {
+        "ja": "新聞・雑誌・書籍",
+        "en": "Newspaper / magazine / book",
+        "zh": "报纸·杂志·书籍",
+        "ko": "신문·잡지·서적"
+      },
+      "category": {
+        "ja": "古紙",
+        "en": "Paper waste",
+        "zh": "废纸",
+        "ko": "폐지"
+      },
+      "notes": {
+        "ja": "種類ごとにひもでしばって出してください。ビニールコーティングされた紙は燃えるごみです。",
+        "en": "Bundle by type with string. Vinyl-coated paper goes in burnable waste.",
+        "zh": "按种类用绳子捆好后丢弃。有塑料涂层的纸张请作为可燃垃圾处理。",
+        "ko": "종류별로 끈으로 묶어 배출하세요. 비닐 코팅된 종이는 가연 쓰레기입니다."
+      },
+      "collection_day": "水曜日（月2回）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "paper_pack",
+      "name": {
+        "ja": "紙パック",
+        "en": "Milk carton / paper pack",
+        "zh": "纸盒（牛奶盒等）",
+        "ko": "종이팩"
+      },
+      "category": {
+        "ja": "古紙",
+        "en": "Paper waste",
+        "zh": "废纸",
+        "ko": "폐지"
+      },
+      "notes": {
+        "ja": "洗ってから開いて乾かし、ひもでしばって出してください。スーパー等の回収ボックスも利用できます。",
+        "en": "Rinse, open flat, and dry. Bundle with string. Store collection boxes are also available.",
+        "zh": "冲洗后展开晒干，用绳子捆好后丢弃。也可使用超市等的回收箱。",
+        "ko": "씻어서 펼쳐 말린 후 끈으로 묶어 배출하세요. 슈퍼마켓 등의 수거함도 이용할 수 있습니다."
+      },
+      "collection_day": "水曜日（月2回）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "kitchen_waste",
+      "name": {
+        "ja": "生ごみ",
+        "en": "Kitchen waste",
+        "zh": "厨余垃圾",
+        "ko": "음식물 쓰레기"
+      },
+      "category": {
+        "ja": "燃えるごみ",
+        "en": "Burnable waste",
+        "zh": "可燃垃圾",
+        "ko": "가연 쓰레기"
+      },
+      "notes": {
+        "ja": "水をよく切ってから出してください。指定のごみ袋に入れて出してください。",
+        "en": "Drain water thoroughly before disposal. Place in designated garbage bags.",
+        "zh": "请充分沥干水分后丢弃。请放入指定垃圾袋中丢弃。",
+        "ko": "물기를 충분히 제거한 후 배출하세요. 지정 쓰레기봉투에 넣어 배출하세요."
+      },
+      "collection_day": "月・木",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "clothing",
+      "name": {
+        "ja": "衣類・布類",
+        "en": "Clothing / fabric",
+        "zh": "衣物·布料",
+        "ko": "의류·직물"
+      },
+      "category": {
+        "ja": "燃えるごみ",
+        "en": "Burnable waste",
+        "zh": "可燃垃圾",
+        "ko": "가연 쓰레기"
+      },
+      "notes": {
+        "ja": "きれいなものは古着として集積所のコンテナへ。汚れているものは燃えるごみへ。",
+        "en": "Clean items go in the recycling container at the collection point. Soiled items go in burnable waste.",
+        "zh": "干净的衣物请放入集积点的容器内。脏的请作为可燃垃圾处理。",
+        "ko": "깨끗한 것은 수거 장소의 컨테이너에 넣으세요. 오염된 것은 가연 쓰레기입니다."
+      },
+      "collection_day": "月・木",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "broken_glass",
+      "name": {
+        "ja": "割れたガラス・陶磁器",
+        "en": "Broken glass / ceramics",
+        "zh": "破损玻璃·陶瓷",
+        "ko": "깨진 유리·도자기"
+      },
+      "category": {
+        "ja": "燃えないごみ",
+        "en": "Non-burnable waste",
+        "zh": "不可燃垃圾",
+        "ko": "불연 쓰레기"
+      },
+      "notes": {
+        "ja": "厚紙などに包み「割れ物注意」と書いて出してください。",
+        "en": "Wrap in thick paper and label 'Fragile' before disposal.",
+        "zh": "请用厚纸等包好，写上「易碎品」后再丢弃。",
+        "ko": "두꺼운 종이 등에 싸서 '깨진 물건 주의'라고 적어 배출하세요."
+      },
+      "collection_day": "第2月曜日（月1回）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "dry_battery",
+      "name": {
+        "ja": "乾電池",
+        "en": "Dry battery",
+        "zh": "干电池",
+        "ko": "건전지"
+      },
+      "category": {
+        "ja": "燃えないごみ",
+        "en": "Non-burnable waste",
+        "zh": "不可燃垃圾",
+        "ko": "불연 쓰레기"
+      },
+      "notes": {
+        "ja": "区内の公共施設・スーパー等の回収ボックスへ。または燃えないごみとして出せます。",
+        "en": "Drop off at collection boxes in public facilities or supermarkets. Can also be placed in non-burnable waste.",
+        "zh": "请投入区内公共设施·超市等的回收箱。也可作为不可燃垃圾丢弃。",
+        "ko": "구내 공공시설·슈퍼마켓 등의 수거함에 넣으세요. 불연 쓰레기로도 배출 가능합니다."
+      },
+      "collection_day": "第2月曜日（月1回）",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "fluorescent_lamp",
+      "name": {
+        "ja": "蛍光灯・LED電球",
+        "en": "Fluorescent lamp / LED bulb",
+        "zh": "荧光灯·LED灯泡",
+        "ko": "형광등·LED전구"
+      },
+      "category": {
+        "ja": "燃えないごみ",
+        "en": "Non-burnable waste",
+        "zh": "不可燃垃圾",
+        "ko": "불연 쓰레기"
+      },
+      "notes": {
+        "ja": "割れないよう紙等に包んで出してください。区役所や家電量販店の回収ボックスへ持参することもできます。",
+        "en": "Wrap carefully to prevent breakage. Can also be taken to collection boxes at ward offices or electronics stores.",
+        "zh": "请用纸等包好以防破损。也可送至区政府或家电量贩店的回收箱。",
+        "ko": "깨지지 않도록 종이 등으로 싸주세요. 구청이나 전자제품 전문점의 수거함에 가져가는 방법도 있습니다."
+      },
+      "collection_day": "回収ボックスへ",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "small_appliance",
+      "name": {
+        "ja": "小型家電",
+        "en": "Small electronics",
+        "zh": "小型家电",
+        "ko": "소형 가전"
+      },
+      "category": {
+        "ja": "小型家電回収",
+        "en": "Small electronics recycling",
+        "zh": "小型家电回收",
+        "ko": "소형 가전 수거"
+      },
+      "notes": {
+        "ja": "辺の長さが30cm以内のものは区役所・スーパー等の回収ボックスへ。30cm以上は粗大ごみの申込が必要です。",
+        "en": "Items with sides up to 30cm: use collection boxes at ward offices or supermarkets. Items over 30cm require oversized waste registration.",
+        "zh": "边长30cm以内可放入区政府、超市等回收箱。超过30cm需要申请大件垃圾处理。",
+        "ko": "변의 길이 30cm 이내: 구청·슈퍼마켓 등의 수거함에 넣으세요. 30cm 이상은 대형 쓰레기 신청이 필요합니다."
+      },
+      "collection_day": "回収ボックスへ",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    },
+    {
+      "item_id": "oversized_waste",
+      "name": {
+        "ja": "粗大ごみ",
+        "en": "Oversized waste",
+        "zh": "大件垃圾",
+        "ko": "대형 쓰레기"
+      },
+      "category": {
+        "ja": "粗大ごみ",
+        "en": "Oversized waste",
+        "zh": "大件垃圾",
+        "ko": "대형 쓰레기"
+      },
+      "notes": {
+        "ja": "事前に粗大ごみ受付センターへ申し込みが必要です。電話またはインターネットで予約し、処理券を購入して貼り付けてください。",
+        "en": "Pre-registration required. Contact the Oversized Waste Reception Center by phone or internet, purchase and attach a processing ticket.",
+        "zh": "需要提前向大件垃圾受理中心申请。请通过电话或网络预约，购买并粘贴处理券。",
+        "ko": "사전에 대형 쓰레기 접수 센터에 신청이 필요합니다. 전화 또는 인터넷으로 예약하고 처리권을 구매하여 부착하세요."
+      },
+      "collection_day": "要申込",
+      "source_url": "https://www.city.shinjuku.lg.jp/seikatsu/gomi00_000005.html",
+      "last_verified_date": "2026-07-10"
+    }
+  ]
+}

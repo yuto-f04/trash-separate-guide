@@ -1,0 +1,46 @@
+{
+  "header": {
+    "title": "Gomi Guide",
+    "subtitle": "多语言垃圾分类指南"
+  },
+  "search": {
+    "placeholder": "搜索物品（例：宝特瓶）",
+    "noResults": "未找到相关物品"
+  },
+  "footer": {
+    "disclaimer": "请务必在当地政府官方网站上确认最新信息。",
+    "copyright": "© 2026 Gomi Guide"
+  },
+  "top": {
+    "heading": "请选择地区",
+    "subheading": "选择您所在地区，查看垃圾分类规则",
+    "tokyo": "东京23区",
+    "osaka": "大阪市",
+    "kanagawa": "神奈川县",
+    "comingSoon": "即将上线"
+  },
+  "region": {
+    "searchTitle": "搜索物品",
+    "categoryAll": "全部",
+    "sourceLink": "查看官方信息"
+  },
+  "item": {
+    "category": "垃圾分类",
+    "notes": "投放注意事项",
+    "collectionDay": "收集日",
+    "source": "来源",
+    "lastVerified": "最后确认日期",
+    "backToList": "返回列表"
+  },
+  "not_found": {
+    "title": "页面未找到",
+    "description": "您查找的页面不存在或已移动。",
+    "backToTop": "返回首页"
+  },
+  "locale": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文",
+    "ko": "한국어"
+  }
+}
